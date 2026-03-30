@@ -78,6 +78,7 @@ python resize_images.py
 
 ### 4.2 Training Configuration
 - **Model**: runwayml/stable-diffusion-v1-5
+- **Trained Model output name**: art_style_v*
 - **Dataset**: `C:/Users/ACER/Letsgosky/kohnya/kohya_ss/dataset/images`
 - **Output**: `C:/Users/ACER/Letsgosky/kohnya/kohya_ss/outputs`
 - **Class Token**: `newstyle` (or `horizonism`)
